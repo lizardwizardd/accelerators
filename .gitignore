@@ -1,0 +1,22 @@
+# Build outputs
+lab1/softmax_cpu
+lab1/softmax_cuda
+lab2/matmul_cpu
+lab2/matmul_cuda
+build_*/
+*.o
+*.a
+
+# Ascend simulator & debug dumps
+*.log
+*.dump
+*.toml
+*.vcd
+core*_*.txt
+sim_log/
+kernel_meta*/
+cceprint/
+npuchk/
+
+# Benchmark results
+*.csv
